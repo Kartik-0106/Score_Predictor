@@ -25,8 +25,8 @@ This is a *Supervised Machine Learning* project that uses *Simple Linear Regress
 ## Installation  
 1. *Clone the repository:*  
    ```bash
-   git clone https://github.com/your-username/Student-Score-Prediction.git
-   cd Student-Score-Prediction
+   git clone https://github.com/your-username/Score_Predictor.git
+   cd Score_Predictor
    
 ## Usage
 - The script trains a model using a given dataset.
@@ -51,3 +51,4 @@ This is a *Supervised Machine Learning* project that uses *Simple Linear Regress
 
 ## Contributing
 Contributions are welcome! Feel free to **fork** this repository and submit a pull request.
+
